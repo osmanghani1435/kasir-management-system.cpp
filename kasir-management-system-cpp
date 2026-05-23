@@ -1,0 +1,67 @@
+#include <iostream>
+#include <string>
+#include <iomanip>
+using namespace std;
+
+// functions start from here 
+
+void menu(){
+    
+   cout << string(70, '=') << endl;
+   cout << setw(50) <<"Please select the goods you want to buy"<<endl; 
+   
+   
+   
+   
+   
+   
+ 
+}
+
+
+// here is the code start and end the fucntions
+
+int main() {
+ 
+// ye var ka section hai for Username and password
+
+string username;
+int password;
+
+
+
+
+//display text only for greeting to user panel 
+
+cout << string(70, '_') << endl;
+
+cout << setw(35) <<" User Panel "<<endl;
+
+cout << setw(35) <<"WElcome back to Cashier App"<<endl; 
+cout << string(70, '-') <<endl;
+
+
+// input section taking user input data in here for user name : 
+cout<< "Enter Correct Username:";
+cin >> username;
+
+cout<< "Enter Password:";
+cin>> password;
+
+
+// verifying input data if correct redirect to fucntions mean make function calls .. 
+if(username=="admin"&&password==123){
+    
+    // fucntions call here : 
+    menu();
+}
+else{
+    
+    cout << string(70, '-') <<endl;
+    cout<< setw(55)<<"Incorrect Username or Password Please Try Again";
+}
+
+
+
+    return 0;
+}
